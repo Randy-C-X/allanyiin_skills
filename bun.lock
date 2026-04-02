@@ -4,6 +4,34 @@
   "workspaces": {
     "": {
       "name": "allanyiin_skills",
+      "dependencies": {
+        "@allanyiin/alternative-solution-designer": "2026.3.31",
+        "@allanyiin/concept-alignment": "2026.3.31",
+        "@allanyiin/earnings-call-interpretation": "2026.3.31",
+        "@allanyiin/ethical-persuasion-strategy": "2026.3.31",
+        "@allanyiin/fermi-estimation": "2026.3.31",
+        "@allanyiin/financial-checkup": "2026.3.31",
+        "@allanyiin/financial-statement-analysis": "2026.3.31",
+        "@allanyiin/frontend-design": "2026.3.31",
+        "@allanyiin/humanize-text": "2026.3.31",
+        "@allanyiin/image-generation": "2026.3.31",
+        "@allanyiin/knowledge-framework": "2026.3.31",
+        "@allanyiin/longdoc-evidence-reader": "2026.3.31",
+        "@allanyiin/longform-writing-process": "2026.3.31",
+        "@allanyiin/markdown-anything": "2026.3.31",
+        "@allanyiin/mcp-http-diagnostics": "2026.3.31",
+        "@allanyiin/mermaid-diagram": "2026.3.31",
+        "@allanyiin/pptx-maker": "2026.3.31",
+        "@allanyiin/problem-decomposer": "2026.3.31",
+        "@allanyiin/skill-creator-advanced": "2026.3.31",
+        "@allanyiin/slide-content-planner": "2026.3.31",
+        "@allanyiin/spec-organizer": "2026.3.31",
+        "@allanyiin/taiwan-braille-converter": "2026.3.31",
+        "@allanyiin/technical-documentation-writer": "2026.3.31",
+        "@allanyiin/vibe-coding-guidelines": "2026.3.31",
+        "@allanyiin/web-access-advanced": "2026.3.31",
+        "@allanyiin/web-search-strategy": "2026.3.31",
+      },
       "devDependencies": {
         "@types/bun": "latest",
       },
@@ -13,6 +41,58 @@
     },
   },
   "packages": {
+    "@allanyiin/alternative-solution-designer": ["@allanyiin/alternative-solution-designer@2026.3.31", "", { "bin": { "alternative-solution-designer": "bin/install.js" } }, "sha512-8Qd32zk3edFRKT5bmU3qpqEuH7gx6EivB97y+DatyaChJV3eClmzxb8MEvQJWgo79NhwenmvhzmwR9KAgXMabg=="],
+
+    "@allanyiin/concept-alignment": ["@allanyiin/concept-alignment@2026.3.31", "", { "bin": { "concept-alignment": "bin/install.js" } }, "sha512-b4OeGghiiovGZ9XYZfP8rCIIH6zxt7kYBdoTOEJuyR2j9kaXj2yjb7HaUL/fsVywpsMppZxGQZOuUYph+gERcA=="],
+
+    "@allanyiin/earnings-call-interpretation": ["@allanyiin/earnings-call-interpretation@2026.3.31", "", { "bin": { "earnings-call-interpretation": "bin/install.js" } }, "sha512-YfFXEBj8xVXkkdzby72UXZP3MPTeWgV/7gLS8Xmnb8NBZF7h0nA8WH+cuvqpktzdysb42Xl/FZSklaokEzyGMQ=="],
+
+    "@allanyiin/ethical-persuasion-strategy": ["@allanyiin/ethical-persuasion-strategy@2026.3.31", "", { "bin": { "ethical-persuasion-strategy": "bin/install.js" } }, "sha512-hfVtXx/MPXmuAj6Dz2EeXvX2H5ANn6rKAWvO5I6P/O8EeICg+kmQiU+y5O7yqkecvBWr///jP98caTFkNfu1eQ=="],
+
+    "@allanyiin/fermi-estimation": ["@allanyiin/fermi-estimation@2026.3.31", "", { "bin": { "fermi-estimation": "bin/install.js" } }, "sha512-afglQtnKffvQfXxRR/37qjqSCDgjqIaUmX4UlLfqjZZDO1lc7EmD0cHYMsF7t+P6iKRKaCr0IajKLUFsoMxZqA=="],
+
+    "@allanyiin/financial-checkup": ["@allanyiin/financial-checkup@2026.3.31", "", { "bin": { "financial-checkup": "bin/install.js" } }, "sha512-AVJjjV5ZhN8u7visfEsWvOjnSpGFjUeGPFEyQTNyl9hqSdr4Wa16MRdlJwBo3zBzJ2tyJwI5S7gaZZqb6Y4prw=="],
+
+    "@allanyiin/financial-statement-analysis": ["@allanyiin/financial-statement-analysis@2026.3.31", "", { "bin": { "financial-statement-analysis": "bin/install.js" } }, "sha512-aeWpKjUfTU4BI+5Cppq5P8LCNEeAsD3uVK/JxlEdPzyf56ugw4uFWX99k++hSZyY0IqULSCrJDyg/SNmr6igJA=="],
+
+    "@allanyiin/frontend-design": ["@allanyiin/frontend-design@2026.3.31", "", { "bin": { "frontend-design": "bin/install.js" } }, "sha512-FNb4+pS+FLBqExlkjbkhvCY/gahzOyoX3VmyYIQwCrFRotAz+rgu14v5YnVyyRJXHXWOkCr1dAPhSWvtmT0OtQ=="],
+
+    "@allanyiin/humanize-text": ["@allanyiin/humanize-text@2026.3.31", "", { "bin": { "humanize-text": "bin/install.js" } }, "sha512-sWK/+70SvAO3RLDtL7tKX0CKef62QLuEhTtN90yD0ocasbhyp24Wg9dwikPmQh559ufjIyCy48rlhdTd2jOOHQ=="],
+
+    "@allanyiin/image-generation": ["@allanyiin/image-generation@2026.3.31", "", { "bin": { "image-generation": "bin/install.js" } }, "sha512-jcDriESWXG6nTwNXn8M/sBytyf5DBuEDu3Ef3If0j2Njz/D2QRyoW+cUcbG/X2i58lVcR6EsiZg+0RfpJJ7Q4g=="],
+
+    "@allanyiin/knowledge-framework": ["@allanyiin/knowledge-framework@2026.3.31", "", { "bin": { "knowledge-framework": "bin/install.js" } }, "sha512-hvvpBaf0N/KWKhYU4aa1K29SchdTDgdM6QTV+rZAzOfbjLF4h3DH9hjMa0bMO4XQVjaT9QiQlsfweitr3FVXGg=="],
+
+    "@allanyiin/longdoc-evidence-reader": ["@allanyiin/longdoc-evidence-reader@2026.3.31", "", { "bin": { "longdoc-evidence-reader": "bin/install.js" } }, "sha512-/IywMgA7MfCGTO2j0pYk63W6QWgUMflH8aY22QtoBDfd8puNeQPCk107pzXF5nfleO3oDXHatfzemql6sqqnaw=="],
+
+    "@allanyiin/longform-writing-process": ["@allanyiin/longform-writing-process@2026.3.31", "", { "bin": { "longform-writing-process": "bin/install.js" } }, "sha512-fDSCs4iYkGaWFhUOS48B/QePazm9ZfEhAiIhxWIEbgKqOXsn+m+q6Ob+LMOi1cvBqUOz88QDPRV0MC067KsNyA=="],
+
+    "@allanyiin/markdown-anything": ["@allanyiin/markdown-anything@2026.3.31", "", { "bin": { "markdown-anything": "bin/install.js" } }, "sha512-JWOIUgl84Rl3kw/rbn2g+CNsvc6dveFFrXCqMPHkfzKztLlG2mcHKwEO/xfSBuCm4n6afyaeW7Yr+2E+rpf/Og=="],
+
+    "@allanyiin/mcp-http-diagnostics": ["@allanyiin/mcp-http-diagnostics@2026.3.31", "", { "bin": { "mcp-http-diagnostics": "bin/install.js" } }, "sha512-uiiBClcjZ7fRoSM0+IPou0Hw/sVVJr4BjKvGKoKZgBpzCL9cwTbs3964qdZuXUi6Js2xcIQefcucdwNKMsDQRw=="],
+
+    "@allanyiin/mermaid-diagram": ["@allanyiin/mermaid-diagram@2026.3.31", "", { "bin": { "mermaid-diagram": "bin/install.js" } }, "sha512-eSIR/kAGNxXlZ7UJl1Cbt/cCMGvFt+yA4cOhecTbFVCLnh4XdTsHioBtmL7BGUghu8ZWVPjEOAtJkms+8/+CIQ=="],
+
+    "@allanyiin/pptx-maker": ["@allanyiin/pptx-maker@2026.3.31", "", { "bin": { "pptx-maker": "bin/install.js" } }, "sha512-43uqbA+Xe/Ed5j2McxokMh9iYi06sOr9/Lw99yBGx4xYaULAsHnkGiVtibkVhJn+Tbc6mhxW/Abx4QBJO9ZgXg=="],
+
+    "@allanyiin/problem-decomposer": ["@allanyiin/problem-decomposer@2026.3.31", "", { "bin": { "problem-decomposer": "bin/install.js" } }, "sha512-YkTeWzPQyPTGZK8JDXwqaVAftHSqERc4qoIpu6LflxWedt7mw22s6eKC6iiebEw0203zcXUphTGa9KJc2tqfqA=="],
+
+    "@allanyiin/skill-creator-advanced": ["@allanyiin/skill-creator-advanced@2026.3.31", "", { "bin": { "skill-creator-advanced": "bin/install.js" } }, "sha512-1dxwEnAFGMQYB0+dtHk75AFF2rERaNBQeWCOcrHUKZC3DiGQOvxFndWG/mxpe4roM90Vh2dukdjtyp86hCuPag=="],
+
+    "@allanyiin/slide-content-planner": ["@allanyiin/slide-content-planner@2026.3.31", "", { "bin": { "slide-content-planner": "bin/install.js" } }, "sha512-O6HZ0aaIO2HFEgXCl+v7czuVrF/oosvv3VDx8HjG+lePsXAxuKe8DG/xZD7oHl3s1p1vtw7XivfoPl8FLqTVPQ=="],
+
+    "@allanyiin/spec-organizer": ["@allanyiin/spec-organizer@2026.3.31", "", { "bin": { "spec-organizer": "bin/install.js" } }, "sha512-VzBTWSDN6ib/gswKY3l36EvyoCMByEFRG18EbuuiOdvtad9WxeXbBrjkb2cpwTu2EW/izY7ca3Lm3BxQB8OGmg=="],
+
+    "@allanyiin/taiwan-braille-converter": ["@allanyiin/taiwan-braille-converter@2026.3.31", "", { "bin": { "taiwan-braille-converter": "bin/install.js" } }, "sha512-UfpaNQQjkHi7B+wahM4MRMWw+aDy06KZgq+/H9cXpx+ILvjTJS8LICR6Sc6iwGUv1Ae/W2urr7NjsuOgoCkfIg=="],
+
+    "@allanyiin/technical-documentation-writer": ["@allanyiin/technical-documentation-writer@2026.3.31", "", { "bin": { "technical-documentation-writer": "bin/install.js" } }, "sha512-cUoMfjIx5AH12VGP7euZXVRvbAXhelx/p8GCamwvYbYqSNrdqTTw918uy+4dgvnDX79SDB/elAFUOLEszTQ/5A=="],
+
+    "@allanyiin/vibe-coding-guidelines": ["@allanyiin/vibe-coding-guidelines@2026.3.31", "", { "bin": { "vibe-coding-guidelines": "bin/install.js" } }, "sha512-xqHsuKj4gXicflVRPNMc04ETHc3zIG5tYq3rY7jfBpsGtFAaQr52tGV/5Gq7CvdAhApSSOWyhcR6Ya7sa4kbVg=="],
+
+    "@allanyiin/web-access-advanced": ["@allanyiin/web-access-advanced@2026.3.31", "", { "bin": { "web-access-advanced": "bin/install.js" } }, "sha512-AW6pgCjPPnPw5IFqb0Pp5H6IWAv5n5WHzZ003M1f0yM4avXVbmTuzEc3QdqFPfEdFJ8BwPScu9NRxLn6mcTOlA=="],
+
+    "@allanyiin/web-search-strategy": ["@allanyiin/web-search-strategy@2026.3.31", "", { "bin": { "web-search-strategy": "bin/install.js" } }, "sha512-4GTPyqAN9Wmy5kn2WSZ0yNOlAfw3h49X6teQHUB05LKp5goMr7/cXwjTCUaurSWlHFz2Qv+Vl5NGMJGEhykv+g=="],
+
     "@types/bun": ["@types/bun@1.3.11", "", { "dependencies": { "bun-types": "1.3.11" } }, "sha512-5vPne5QvtpjGpsGYXiFyycfpDF2ECyPcTSsFBMa0fraoxiQyMJ3SmuQIGhzPg2WJuWxVBoxWJ2kClYTcw/4fAg=="],
 
     "@types/node": ["@types/node@25.5.0", "", { "dependencies": { "undici-types": "~7.18.0" } }, "sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw=="],

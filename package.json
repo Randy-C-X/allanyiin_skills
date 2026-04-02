@@ -3,10 +3,42 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "sync:allanyiin": "bun scripts/install-allanyiin.mjs",
+    "sync:skills": "bun scripts/sync-skill-libs.mjs"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@allanyiin/alternative-solution-designer": "2026.3.31",
+    "@allanyiin/concept-alignment": "2026.3.31",
+    "@allanyiin/earnings-call-interpretation": "2026.3.31",
+    "@allanyiin/ethical-persuasion-strategy": "2026.3.31",
+    "@allanyiin/fermi-estimation": "2026.3.31",
+    "@allanyiin/financial-checkup": "2026.3.31",
+    "@allanyiin/financial-statement-analysis": "2026.3.31",
+    "@allanyiin/frontend-design": "2026.3.31",
+    "@allanyiin/humanize-text": "2026.3.31",
+    "@allanyiin/image-generation": "2026.3.31",
+    "@allanyiin/knowledge-framework": "2026.3.31",
+    "@allanyiin/longdoc-evidence-reader": "2026.3.31",
+    "@allanyiin/longform-writing-process": "2026.3.31",
+    "@allanyiin/markdown-anything": "2026.3.31",
+    "@allanyiin/mcp-http-diagnostics": "2026.3.31",
+    "@allanyiin/mermaid-diagram": "2026.3.31",
+    "@allanyiin/pptx-maker": "2026.3.31",
+    "@allanyiin/problem-decomposer": "2026.3.31",
+    "@allanyiin/skill-creator-advanced": "2026.3.31",
+    "@allanyiin/slide-content-planner": "2026.3.31",
+    "@allanyiin/spec-organizer": "2026.3.31",
+    "@allanyiin/taiwan-braille-converter": "2026.3.31",
+    "@allanyiin/technical-documentation-writer": "2026.3.31",
+    "@allanyiin/vibe-coding-guidelines": "2026.3.31",
+    "@allanyiin/web-access-advanced": "2026.3.31",
+    "@allanyiin/web-search-strategy": "2026.3.31"
   }
 }
