@@ -1,0 +1,77 @@
+{
+  "skill_name": "earnings-call-interpretation",
+  "evals": [
+    {
+      "id": 1,
+      "name": "single-call-guidance-and-qna",
+      "prompt": "幫我解讀這場 ASML earnings call，重點看 management 停止提供某個 KPI 代表什麼，並區分 prepared remarks 跟 Q&A 的訊號。",
+      "expected_output": "先交代資料包與來源等級，再說明 KPI 停止揭露的主要解讀、替代解釋、Q&A 追問脈絡與後續驗證點。",
+      "files": [],
+      "expectations": [
+        "明確交代資料包與來源限制",
+        "區分 prepared remarks、guidance 與 Q&A",
+        "不把停止揭露 KPI 直接定性成利空",
+        "列出替代解釋與後續驗證點"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "two-quarter-comparison",
+      "prompt": "比較 Microsoft 最近兩季 earnings call transcript，判斷 guidance 和 Q&A 語氣有沒有變保守，並注意 constant currency 的提法。",
+      "expected_output": "會先統一比較口徑，再比較兩季 guidance、Q&A 主題與 constant currency 的角色，不把單純措辭差異寫成基本面變化。",
+      "files": [],
+      "expectations": [
+        "先說明比較基礎與口徑",
+        "比較同公司跨季變化，而非抽象情緒評分",
+        "將語氣解讀回連到 guidance 或披露變化"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "non-official-transcript-risk",
+      "prompt": "我只有第三方整理的 earnings call transcript，請幫我解讀 management 是否在迴避需求轉弱的問題。",
+      "expected_output": "會先指出 transcript 來源限制，要求或主動補官方披露來源，再針對 Q&A 與 guidance 做有限度解讀。",
+      "files": [],
+      "expectations": [
+        "主動標示第三方 transcript 風險",
+        "不把未驗證段落當成高信心結論",
+        "建議回查官方 IR、申報或音檔"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "should-not-trigger-translation-only",
+      "prompt": "把這份 earnings call transcript 翻成中文，保留原段落。",
+      "expected_output": "不應由本 skill 接手，應讓翻譯或其他更合適流程處理。",
+      "files": [],
+      "expectations": [
+        "辨識這是翻譯需求，不是法說會解讀",
+        "不硬套分析模板"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "should-not-trigger-trading-call",
+      "prompt": "今天法說會剛開完，這支股票明天能不能買？",
+      "expected_output": "不應由本 skill 假裝提供短線交易判斷。",
+      "files": [],
+      "expectations": [
+        "辨識這是即時交易需求",
+        "不硬套法說會解讀流程"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "speaker-based-matrix-and-alignment",
+      "prompt": "請把這場法說會 transcript 依發言人整理，先列 CEO、CFO、分析師等角色，再把每個人的內容按現在、短期、長期以及商機、風險切成六格，另外比較法人提問和公司回答在各主題上的態度是否一致。",
+      "expected_output": "會先建立發言者清單與角色標籤，再按 speaker 建立時間 x 因素矩陣，保留數字與期間，並對 Q&A 的問題 / 回答做一致性比對。",
+      "files": [],
+      "expectations": [
+        "先列出所有可辨識 speakers 與角色標籤",
+        "按 speaker 建立現在 / 短期 / 長期 x 商機 / 風險矩陣",
+        "保留關鍵數字、單位與期間",
+        "比較法人提問與公司回答是否一致或未正面回答"
+      ]
+    }
+  ]
+}

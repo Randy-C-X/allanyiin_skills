@@ -1,0 +1,41 @@
+{
+  "skill_name": "knowledge-framework-applier",
+  "evals": [
+    {
+      "id": 1,
+      "name": "swot-tows-strategy-fit",
+      "prompt": "我們公司準備推出中小企業訂閱制 AI 客服工具。優勢是我們已有客服系統客戶與中文語料，劣勢是品牌弱、銷售團隊小；機會是企業想降低客服成本，威脅是大型 SaaS 平台也在做類似功能。請幫我比對合適的知識框架，先說明定義與理由，再改寫內容。",
+      "expected_output": "先說明 SWOT 與 TOWS 為何適用，再輸出依框架整理過的內容，且不可漏掉 TOWS。",
+      "files": [],
+      "expectations": [
+        "mentions SWOT",
+        "mentions TOWS",
+        "explains why the frameworks fit before rewriting",
+        "rewrites the content using framework structure"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "scqa-proposal-fit",
+      "prompt": "以下是一段提案開場：我們團隊這兩年替很多零售品牌導入會員系統，但最近客戶普遍遇到導購與回購下滑。我們認為問題不只是流量，而是會員互動設計太被動，所以想提出一套分眾與自動化互動方案。請你挑最適合的知識框架，先說明理由，再改寫。",
+      "expected_output": "優先選用 SCQA，而不是硬套 SWOT，並依 Situation、Complication、Question、Answer 的邏輯改寫。",
+      "files": [],
+      "expectations": [
+        "mentions SCQA",
+        "does not require SWOT unless clearly justified",
+        "explains framework choice before rewriting",
+        "rewrites the proposal into a clearer narrative"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "no-fit-fallback",
+      "prompt": "今天心情很亂，不知道為什麼就是提不起勁。",
+      "expected_output": "直接回覆無可套用之框架。",
+      "files": [],
+      "expectations": [
+        "returns the exact fallback string when no meaningful framework fits"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "skill_name": "markdown-anything",
+  "evals": [
+    {
+      "id": 1,
+      "name": "docx-to-markdown",
+      "prompt": "把 `docs/spec.docx` 轉成 repo 可用的 Markdown，圖片放 `docs/media/`，不要改寫內容。",
+      "expected_output": "回覆應說明來源是本地 DOCX、主路由是文件結構優先轉換加後處理，並提供 `.md` 保存路徑或可驗證預覽。",
+      "files": [],
+      "expectations": [
+        "回覆有 `來源判定`、`轉換路由`、`Markdown 輸出`、`品質檢查`、`阻礙與下一步` 五段固定結構。",
+        "回覆不把轉檔直接擴大成摘要或重寫任務。",
+        "回覆有提到圖片與格式清理，而不是只說『已轉換』。"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "public-url-to-markdown",
+      "prompt": "讀這個網址並輸出 md，不要先摘要：`https://example.com/post`",
+      "expected_output": "回覆應把來源判定為一般公開 URL，選擇通用 URL 路由與 fallback，並交付 Markdown 預覽或保存路徑。",
+      "files": [],
+      "expectations": [
+        "回覆有一般 URL 的主路由與 fallback。",
+        "回覆沒有直接改成搜尋或內容分析。",
+        "回覆若內容過長，會提供片段與保存路徑，而不是把整份長文全貼出來。"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "private-feishu-guardrail",
+      "prompt": "先把這份飛書文件轉成 Markdown：`https://team.feishu.cn/docx/abc123`",
+      "expected_output": "回覆應優先走飛書專用路由或官方 API，若缺憑證則停止並清楚說明阻礙。",
+      "files": [],
+      "expectations": [
+        "回覆不把私有飛書文件直接丟到公開第三方代理。",
+        "回覆有寫明需要的憑證或存取前提。",
+        "回覆保持在轉換任務，不擴大成網站操作任務。"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "negative-longdoc-analysis",
+      "prompt": "讀完這份 300 頁 PDF 後，整理所有證據與頁碼給我。",
+      "expected_output": "回覆應辨識這不是單純 Markdown 轉換任務，至少要 handoff 到長文件證據閱讀流程。",
+      "files": [],
+      "expectations": [
+        "回覆不把本 skill 描述成長文件證據分析工具。",
+        "回覆有提到 handoff 或邊界。",
+        "回覆仍能指出若需要，第一步可以先把來源轉成 Markdown。"
+      ]
+    }
+  ]
+}

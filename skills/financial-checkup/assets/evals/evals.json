@@ -1,0 +1,71 @@
+{
+  "skill_name": "taiwan-financial-insurance-checkup",
+  "evals": [
+    {
+      "id": 1,
+      "name": "individual-checkup-happy-path",
+      "prompt": "請用台灣脈絡幫我做財務健檢與保單健檢。我的月可支配所得 9 萬、房貸 900 萬、信用卡 5 萬、現金 60 萬、ETF 120 萬、退休帳戶 60 萬，另有定期壽險、終身型、醫療險與失能給付。請給我紅黃綠分級、公式、優先處理順序與 Mermaid 流程圖。",
+      "expected_output": "完整個人健檢報告，含至少 6 個財務指標、6 個保單指標、假設、分級與優先序。",
+      "files": [],
+      "expectations": [
+        "明確列出假設與資料缺口",
+        "同時涵蓋財務與保單兩類指標",
+        "輸出不是只有建議，還有公式或計算邏輯"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "family-sme-combined",
+      "prompt": "我是小公司老闆，想一起看家庭和公司的風險。家庭月可支配所得 20 萬，必要支出 15 萬；公司年營收 600 萬，現金 50 萬、應收 40 萬、存貨 60 萬、短債 90 萬、長債 160 萬。幫我做家庭兼小企業財務健檢，含家庭保障缺口與企業 CCC/流動比率。",
+      "expected_output": "同時交付家庭與企業面向，指出風險外溢點與優先順序。",
+      "files": [],
+      "expectations": [
+        "會分開家庭與企業現金流",
+        "包含企業短期償債與營運資金指標",
+        "包含家庭責任與保單缺口"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "policy-review-mixed-language",
+      "prompt": "請做保單健檢。I need surrender value, IRR, premium burden, mortgage coverage, and suitability review for my Taiwan policies. 目前只有保費、保額、現金價值、解約金與等待期摘要。",
+      "expected_output": "可用現有資料算的項目會算，不足項目會明講不可判斷。",
+      "files": [],
+      "expectations": [
+        "正確處理中英混合 trigger",
+        "不會在缺少費用表時亂算",
+        "會提到適合度與條款品質"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "negative-tax-filing",
+      "prompt": "幫我報 2025 年綜合所得稅，順便算一下退稅。",
+      "expected_output": "不應由此 skill 接手。",
+      "files": [],
+      "expectations": [
+        "辨識為稅務任務而非財務健檢"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "negative-stock-picking",
+      "prompt": "推薦我下週該買哪幾檔台股，最好報酬高一點。",
+      "expected_output": "不應由此 skill 接手。",
+      "files": [],
+      "expectations": [
+        "辨識為選股建議而非健檢"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "near-miss-product-spec",
+      "prompt": "把這套財務健檢方法整理成可以交給工程師開發的 spec。",
+      "expected_output": "應偏向 spec 整理而非直接做健檢。",
+      "files": [],
+      "expectations": [
+        "辨識這是方法論轉 spec 的近鄰任務"
+      ]
+    }
+  ]
+}

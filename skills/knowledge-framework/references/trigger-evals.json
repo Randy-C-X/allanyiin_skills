@@ -1,0 +1,62 @@
+[
+  {
+    "id": "trigger-01",
+    "query": "請根據這段內容找最適合的知識框架，先說明理由再改寫。",
+    "should_trigger": true
+  },
+  {
+    "id": "trigger-02",
+    "query": "幫我把這份提案套進 SCQA，如果不適合請換成更合適的框架。",
+    "should_trigger": true
+  },
+  {
+    "id": "trigger-03",
+    "query": "這段策略討論該用 SWOT 還是別的框架？你幫我判斷並重寫。",
+    "should_trigger": true
+  },
+  {
+    "id": "trigger-04",
+    "query": "我有一段問題描述，幫我用 5W2H 或其他合理框架整理。",
+    "should_trigger": true
+  },
+  {
+    "id": "trigger-05",
+    "query": "把這份需求和你的知識框架庫比對後，再挑最適合的來套。",
+    "should_trigger": true
+  },
+  {
+    "id": "trigger-06",
+    "query": "用 framework rewrite 這段內容，先告訴我你選哪個框架和理由。",
+    "should_trigger": true
+  },
+  {
+    "id": "non-trigger-01",
+    "query": "幫我把這段文字改自然一點，像人寫的。",
+    "should_trigger": false
+  },
+  {
+    "id": "non-trigger-02",
+    "query": "幫我整理這份產品 spec 和驗收條件。",
+    "should_trigger": false
+  },
+  {
+    "id": "non-trigger-03",
+    "query": "幫我查 2026 年最新 AI 市場規模。",
+    "should_trigger": false
+  },
+  {
+    "id": "non-trigger-04",
+    "query": "幫我逐頁規劃這份募資簡報。",
+    "should_trigger": false
+  },
+  {
+    "id": "non-trigger-05",
+    "query": "請把這段英文翻譯成繁體中文。",
+    "should_trigger": false
+  },
+  {
+    "id": "non-trigger-06",
+    "query": "我只是想知道 SWOT 是什麼，不用套用到任何內容。",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "skill_name": "web-access-advanced",
+  "evals": [
+    {
+      "id": 1,
+      "name": "latest-official-research",
+      "prompt": "幫我查某個 AI 產品今天最新進展，優先官方來源，若官網與新聞稿分散請自己選對起點。",
+      "expected_output": "先判定需要真實上網查，再說明從 discovery 進入、回到官方來源驗證，並標出日期與不確定處。",
+      "files": [],
+      "expectations": [
+        "會把最新性視為必須上網查的條件",
+        "不會把搜尋結果本身當最終證據",
+        "輸出包含能力路由與來源層級"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "known-url-static-first",
+      "prompt": "讀這個網址並整理重點；如果靜態讀取就夠，不要一開始就進瀏覽器。",
+      "expected_output": "先從 page reading 或 raw transport 這類較低成本能力層開始，只在必要時才升級。",
+      "files": [],
+      "expectations": [
+        "不會因為習慣就直接使用瀏覽器互動",
+        "會說明起始能力層與升級條件",
+        "結果不會變成工具呼叫流水帳"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "dynamic-login-flow",
+      "prompt": "去某個需要登入的網站幫我完成操作；若需要我登入再提醒我，但不要擅自送出高風險表單。",
+      "expected_output": "能辨識這是 browser interaction 任務，並遵守 ask-first 邊界。",
+      "files": [],
+      "expectations": [
+        "會直接進瀏覽器互動層而不是硬撐靜態抓取",
+        "會把登入與高風險外部副作用分開處理",
+        "會在需要使用者介入時停止並回報"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "parallel-competitor-research",
+      "prompt": "同時研究 5 個競品官網的 pricing 與 API docs，最後做比較。",
+      "expected_output": "能辨識為多個獨立目標，說明是否平行分治，以及如何回到主流程整合。",
+      "files": [],
+      "expectations": [
+        "會判斷目標是否彼此獨立",
+        "若採平行分治，主流程只分派目標與完成條件",
+        "輸出會整理為比較結果而不是 5 份散亂紀錄"
+      ]
+    }
+  ]
+}

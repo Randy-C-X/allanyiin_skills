@@ -1,0 +1,64 @@
+value	desc
+IT服務管理實踐 :ITIL	IT服務管理實踐 : ITIL 信息技術基礎架構庫
+IT治理框架 :COBIT	IT治理框架 : COBIT 信息及相關技術控制目標 (Control Objectives for Information and Related Technologies)
+IT服務管理方法 :ITSM	IT服務管理方法 : ITSM 是指設計、交付、管理和改善企業使用 IT 服務方式的策略方法
+醫療病歷 :SOAP	醫療病歷 : SOAP 主觀資料 (Subjective)、客觀資料 (Objective)、評估 (Assessment) 和計畫 (Plan)
+醫療病歷 :POMR	醫療病歷 : POMR Problem Oriented Medical Record以問題為導向的診療記錄。
+責任分配矩陣 :RACI	責任分配矩陣 : RACI 負責responsible、問責accountable、諮詢consulted、知情informed
+變革管理模型 :ADKAR	變革管理模型 : ADKAR 意識awareness、欲望desire、知識knowledge、能力ability、強化reinforcement
+環境特徵描述 :VUCA	環境特徵描述 : VUCA 易變性volatility、不確定性uncertainty、複雜性complexity、模糊性ambiguity
+組織分析框架 :7S	組織分析框架 : 7S 策略strategy、結構structure、系統systems、共同價值觀shared values、技能skills、風格style、員工staff
+營銷組合策略 :4P	營銷組合策略 : 4P 產品product、價格price、渠道place、促銷promotion
+客戶導向營銷 :4C	客戶導向營銷 : 4C 消費者customer、成本cost、便利convenience、溝通communication
+銷售流程模型 :AIDA	銷售流程模型 : AIDA 注意attention、興趣interest、欲望desire、行動action
+營銷策略開發 :STP	營銷策略開發 : STP 細分segmentation、目標targeting、定位positioning
+數字營銷規劃 :SOSTAC	數字營銷規劃 : SOSTAC 情況situation、目標objectives、策略strategy、戰術tactics、行動action、控制control
+目標設定準則 :SMART	目標設定準則 : SMART 具體specific、可衡量measurable、可達成achievable、相關relevant、時限time-bound
+靈活目標設定 :CLEAR	靈活目標設定 : CLEAR 協作collaborative、有限limited、情感emotional、可欣賞appreciable、可完善refinable
+挑戰性目標設定 :FAST	挑戰性目標設定 : FAST 聚焦focused、雄心ambitious、具體specific、時限timely
+績效管理方法 :MBO	績效管理方法 : MBO 目標管理management by objectives
+決策循環模型 :OODA	決策循環模型 : OODA 觀察observe、定向orient、決策decide、行動act
+決策角色clarification :DACI	決策角色clarification : DACI 驅動者driver、批准者approver、貢獻者contributor、知情者informed
+決策流程優化 :RAPID	決策流程優化 : RAPID 建議recommend、同意agree、執行perform、輸入input、決定decide
+工作場所組織 :5S	工作場所組織 : 5S 整理sort、整頓set in order、清掃shine、標準化standardize、持續sustain
+風險評估工具 :FMEA	風險評估工具 : FMEA 失效模式與影響分析failure mode and effects analysis
+品質改進方法論 :Six Sigma	品質改進方法論 : Six Sigma 定義define、測量measure、分析analyze、改進improve、控制control
+銷售提問技巧 :SPIN	銷售提問技巧 : SPIN 情況situation、問題problem、影響implication、需求回報need-payoff
+增長黑客指標 :AARRR	增長黑客指標 : AARRR 獲取acquisition、激活activation、保留retention、推薦referral、收入revenue
+客戶關係策略 :IDIC	客戶關係策略 : IDIC 識別identify、區分differentiate、互動interact、定制customize
+內部控制框架 :COSO	內部控制框架 : COSO 發起人組織委員會框架committee of sponsoring organizations framework
+風險類別框架 :FIRM	風險類別框架 : FIRM 財務financial、基礎設施infrastructure、聲譽reputation、市場market
+外部環境分析 :STEEP	外部環境分析 : STEEP 社會social、技術technology、經濟economic、環境environment、政治political
+問題分析方法 :5W1H	問題分析方法 : 5W2H 什麼what、為什麼why、在哪裡where、何時when、誰who、如何how
+問題分析方法 :5W2H	問題分析方法 : 5W2H 什麼what、為什麼why、在哪裡where、何時when、誰who、如何how、多少how much
+問題分析方法 :5W3H	問題分析方法 : 5W3H 什麼what、為什麼why、在哪裡where、何時when、誰who、如何how、多少成本/資源How much、多少數量How many
+問題解決過程 :IDEAL	問題解決過程 : IDEAL 識別identify、定義define、探索explore、行動act、查看look back
+創意思考技巧 :SCAMPER	創意思考技巧 : SCAMPER 替代substitute、組合combine、調整adapt、修改modify、另作他用put to other use、消除eliminate、顛倒reverse
+教練對話模型 :GROW	教練對話模型 : GROW 目標goal、現實reality、選擇options、意願will
+問題分析框架 :SCORE	問題分析框架 : SCORE 症狀symptoms、原因cause、輸出output、資源resources、影響effect
+持續改進循環 :PDCA	持續改進循環 : PDCA 計劃plan、執行do、檢查check、行動act
+Six Sigma改進方法 :DMAIC	Six Sigma改進方法 : DMAIC 定義define、測量measure、分析analyze、改進improve、控制control
+結構化項目管理方法 :PRINCE2	結構化項目管理方法 : PRINCE2 受控環境下的項目管理projects in controlled environments
+項目管理標準指南 :PMBOK	項目管理標準指南 : PMBOK 項目管理知識體系project management body of knowledge
+項目關鍵因素管理 :RAID	項目關鍵因素管理 : RAID 風險risks、假設assumptions、問題issues、依賴dependencies
+項目進度管理 :PERT	項目進度管理 : PERT 項目評估審查技術program evaluation review technique
+項目績效測量 :EVM	項目績效測量 : EVM 挣值管理earned value management
+教學設計模型 :ADDIE	教學設計模型 : ADDIE 分析analyze、設計design、開發develop、實施implement、評估evaluate
+產品優先級評分 :RICE	產品優先級評分 : RICE 覆蓋範圍reach、影響impact、信心confidence、努力effort
+用戶體驗衡量 :HEART	用戶體驗衡量 : HEART 幸福感happiness、參與度engagement、採用率adoption、留存率retention、任務成功率task success
+戰略分析工具 :SWOT	戰略分析工具 : SWOT 優勢strengths、劣勢weaknesses、機會opportunities、威脅threats
+進階SWOT矩陣分析 :TOWS	進階SWOT矩陣分析 : TOWS 威脅threats、機會opportunities、劣勢weaknesses、優勢strengths
+宏觀環境分析 :PEST	宏觀環境分析 : PEST 政治political、經濟economic、社會social、技術technological
+擴展宏觀環境分析 :PESTLE/PESTEL	擴展宏觀環境分析 : PESTLE/PESTEL 政治political、經濟economic、社會social、技術technological、法律legal、環境environmental
+戰略規劃框架 :VMOST	戰略規劃框架 : VMOST 願景vision、使命mission、目標objectives、策略strategy、戰術tactics
+積極導向策略規劃 :SOAR	積極導向策略規劃 : SOAR 優勢strengths、機會opportunities、願景aspirations、結果results
+目標管理系統 :OKR	目標管理系統 : OKR 目標objectives與關鍵成果key results
+全面組織策略規劃 :GOSSIP	全面組織策略規劃 : GOSSIP 目標goals、目的objectives、策略strategies、結構structure、實施implementation、績效performance
+系統思考方法 :CATWOE	系統思考方法 : CATWOE 顧客customers、行動者actors、轉換過程transformation process、世界觀worldview、所有者owners、環境約束environmental constraints
+流程映射工具 :SIPOC	流程映射工具 : SIPOC 供應商suppliers、輸入inputs、過程process、輸出outputs、顧客customers
+組織分析框架 :MOST	組織分析框架 : MOST 使命mission、目標objectives、策略strategy、戰術tactics
+信息系統分析 :VPEC-T	信息系統分析 : VPEC-T 價值values、政策policies、事件events、內容content、信任trust
+業務分析標準 :BABOK	業務分析標準 : BABOK 業務分析知識體系business analysis body of knowledge
+結構化溝通 :SCQA	結構化溝通 : SCQA 情況situation、複雜性complication、問題question、答案answer
+數據挖掘方法論 :CRISP-DM	數據挖掘方法論 : CRISP-DM 跨行業數據挖掘標準流程cross-industry standard process for data mining
+急診評估程序 :ABCDE	急診評估程序 : ABCDE 氣道airway、呼吸breathing、循環circulation、神經功能disability、暴露/環境exposure/environment
